@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sakthivel Basker | Full Stack Python Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Typed.js for typing effect -->
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+</head>
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor2"></div>
+
+    <!-- Background Shapes -->
+    <div class="bg-shape shape-1"></div>
+    <div class="bg-shape shape-2"></div>
+    <div class="bg-shape shape-3"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">
+            <span>SK.</span>Dev
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <span class="greeting">Hello, I'm</span>
+                <h1 class="name">Sakthivel Basker</h1>
+                <h2 class="role">I'm a <span class="typing-text"></span></h2>
+                <p class="hero-desc">
+                    Crafting robust backends and seamless user experiences with Python, Django, and React.
+                    Turning complex problems into elegant solutions.
+                </p>
+                <div class="hero-btns">
+                    <a href="#contact" class="btn btn-primary">Hire Me <i class="fas fa-paper-plane"></i></a>
+                    <a href="#projects" class="btn btn-outline">View Work</a>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <h3>2+</h3>
+                        <p>Projects</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>100%</h3>
+                        <p>Dedication</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>Pro</h3>
+                        <p>Developer</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="profile-card">
+                    <div class="profile-img">
+                        <!-- Replace with your actual image URL -->
+                        <img src="https://ui-avatars.com/api/?name=Sakthivel+Basker&background=0D8ABC&color=fff&size=200&font-size=0.4" alt="Sakthivel Basker">
+                    </div>
+                    <div class="profile-badge">
+                        <i class="fas fa-check-circle"></i> Available for work
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-down">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">Who Am I?</span>
+                <h2 class="title">About Me</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-visual">
+                    <div class="code-block">
+                        <div class="code-header">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <pre><code>
+class Developer:
+    def __init__(self):
+        self.name = "Sakthivel"
+        self.role = "Full Stack Python"
+        self.skills = ["Django", "React", "MySQL"]
+
+    def build(self, project):
+        return f"Building {project} with perfection"
+                        </code></pre>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h3>Building Digital Experiences That Matter</h3>
+                    <p>
+                        I am a passionate <strong>Python Full Stack Developer</strong> with expertise in building dynamic web applications.
+                        From designing clean user interfaces with HTML/CSS/JS to developing powerful backends with Django,
+                        I bridge the gap between concept and reality.
+                    </p>
+                    <p>
+                        My hands-on experience includes developing an <strong>EV Charging Port Booking System</strong> and an
+                        <strong>Employee Attendance Management System</strong>. I specialize in creating scalable solutions,
+                        managing databases, and implementing secure authentication systems.
+                    </p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <i class="fas fa-code"></i>
+                            <span>Clean Code</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-rocket"></i>
+                            <span>Fast Performance</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Secure Apps</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">What I Know?</span>
+                <h2 class="title">Technical Skills</h2>
+            </div>
+            <div class="skills-wrapper">
+                <div class="skills-category">
+                    <h3>Languages</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item" data-percent="90">
+                            <div class="skill-icon"><i class="fab fa-python"></i></div>
+                            <span>Python</span>
+                            <div class="skill-bar"><div class="skill-progress"></div></div>
+                        </div>
+                        <div class="skill-item" data-percent="85">
+                            <div class="skill-icon"><i class="fab fa-js"></i></div>
+                            <span>JavaScript</span>
+                            <div class="skill-bar"><div class="skill-progress"></div></div>
+                        </div>
+                        <div class="skill-item" data-percent="95">
+                            <div class="skill-icon"><i class="fab fa-html5"></i></div>
+                            <span>HTML5</span>
+                            <div class="skill-bar"><div class="skill-progress"></div></div>
+                        </div>
+                        <div class="skill-item" data-percent="90">
+                            <div class="skill-icon"><i class="fab fa-css3-alt"></i></div>
+                            <span>CSS3</span>
+                            <div class="skill-bar"><div class="skill-progress"></div></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skills-category">
+                    <h3>Frameworks & Tools</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item" data-percent="88">
+                            <div class="skill-icon"><i class="fab fa-django"></i></div>
+                            <span>Django</span>
+                            <div class="skill-bar"><div class="skill-progress"></div></div>
+                        </div>
+                        <div class="skill-item" data-percent="75">
+                            <div class="skill-icon"><i class="fab fa-react"></i></div>
+                            <span>React.js</span>
+                            <div class="skill-bar"><div class="skill-progress"></div></div>
+                        </div>
+                        <div class="skill-item" data-percent="80">
+                            <div class="skill-icon"><i class="fas fa-database"></i></div>
+                            <span>MySQL/SQLite</span>
+                            <div class="skill-bar"><div class="skill-progress"></div></div>
+                        </div>
+                        <div class="skill-item" data-percent="85">
+                            <div class="skill-icon"><i class="fab fa-git-alt"></i></div>
+                            <span>Git/GitHub</span>
+                            <div class="skill-bar"><div class="skill-progress"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">What I Built?</span>
+                <h2 class="title">Featured Projects</h2>
+            </div>
+            <div class="projects-grid">
+
+                <div class="project-card">
+                    <div class="project-content">
+                        <div class="project-number">01</div>
+                        <h3>EV Charging Port Booking System</h3>
+                        <p>A comprehensive web application allowing users to check availability, reserve charging slots, and manage bookings. Includes an admin panel for station management.</p>
+                        <ul class="project-tags">
+                            <li>Django</li>
+                            <li>HTML/CSS/JS</li>
+                            <li>SQLite</li>
+                            <li>Email API</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="https://github.com/svel18122-star" target="_blank" class="project-link">
+                                <i class="fab fa-github"></i> View Code
+                            </a>
+                            <a href="#" class="project-link">
+                                <i class="fas fa-external-link-alt"></i> Live Demo
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-visual" style="background: linear-gradient(135deg, #00c6fb 0%, #005bea 100%);">
+                        <i class="fas fa-charging-station"></i>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-content">
+                        <div class="project-number">02</div>
+                        <h3>Employee Attendance Management System</h3>
+                        <p>A robust system for tracking employee attendance with separate portals for employees and administrators. Features include history tracking and status management.</p>
+                        <ul class="project-tags">
+                            <li>Django</li>
+                            <li>JavaScript</li>
+                            <li>SQLite</li>
+                            <li>Auth</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="https://github.com/svel18122-star" target="_blank" class="project-link">
+                                <i class="fab fa-github"></i> View Code
+                            </a>
+                            <a href="#" class="project-link">
+                                <i class="fas fa-external-link-alt"></i> Live Demo
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-visual" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                        <i class="fas fa-user-clock"></i>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">My Journey</span>
+                <h2 class="title">Education & Certifications</h2>
+            </div>
+            <div class="timeline">
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2020 - 2023</div>
+                    <div class="timeline-content">
+                        <h3>Bachelor of Business Administration</h3>
+                        <p>Thanthai Hans Roever Arts & Science College, Perambalur</p>
+                        <span class="timeline-type">University</span>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2018 - 2020</div>
+                    <div class="timeline-content">
+                        <h3>Higher Secondary</h3>
+                        <p>C.S.I High Sec School, Ariyalur</p>
+                        <span class="timeline-type">Schooling</span>
+                        <p class="sub-desc">Commerce: Accountancy, Business Studies, Economics, Statistics</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2023</div>
+                    <div class="timeline-content">
+                        <h3>Python Full Stack Development Professional</h3>
+                        <p>IBM</p>
+                        <span class="timeline-type certification">Certification</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">Get In Touch</span>
+                <h2 class="title">Contact Me</h2>
+            </div>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="info-card">
+                        <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div class="info-text">
+                            <h4>Location</h4>
+                            <p>Chennai, India</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon"><i class="fas fa-phone-alt"></i></div>
+                        <div class="info-text">
+                            <h4>Phone</h4>
+                            <p><a href="tel:9600913307">+91 9600913307</a></p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon"><i class="fas fa-envelope"></i></div>
+                        <div class="info-text">
+                            <h4>Email</h4>
+                            <p><a href="mailto:svel18122@gmail.com">svel18122@gmail.com</a></p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/sakthi-vel-9b2131276" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://github.com/svel18122-star" target="_blank"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2023 Sakthivel Basker. All Rights Reserved.</p>
+            <p>Designed & Built by <span>Sakthivel Basker</span></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
